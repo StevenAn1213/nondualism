@@ -1,0 +1,166 @@
+/* ===== Lettertypes (staan in de map fonts, geen externe server nodig) ===== */
+
+@font-face { font-family: 'Lora'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/lora-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Lora'; font-style: italic; font-weight: 400; font-display: swap; src: url('fonts/lora-latin-400-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Lora'; font-style: normal; font-weight: 600; font-display: swap; src: url('fonts/lora-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Lora'; font-style: italic; font-weight: 600; font-display: swap; src: url('fonts/lora-latin-600-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 300; font-display: swap; src: url('fonts/inter-latin-300-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/inter-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 500; font-display: swap; src: url('fonts/inter-latin-500-normal.woff2') format('woff2'); }
+
+/* ===== Kleuren ===== */
+
+:root {
+    --bg: #060606;          /* Even zwart als de foto, zodat die naadloos overloopt */
+    --text: #e2e2e2;        /* Zacht neutraal wit, rustiger voor de ogen dan puur wit */
+    --muted: #8c8c8c;       /* Neutraal grijs voor lijnen */
+    --accent: #bdbdbd;      /* Lichtgrijs voor links */
+    --accent-hover: #ffffff;
+
+    /* Vaste lettertypes, met systeemlettertypes als reserve */
+    --serif: 'Lora', Charter, Georgia, serif;
+    --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+/* ===== Basis ===== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--serif);
+    font-size: 18px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+.container {
+    max-width: 640px;       /* Ongeveer 65 tekens per regel: prettig om te lezen */
+    margin: 0 auto;
+    padding: 48px 24px 40px;
+}
+
+/* ===== Titel ===== */
+
+header {
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 24px;
+    font-family: var(--sans);
+    font-weight: 300;
+    font-size: clamp(30px, 4vw, 40px);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    line-height: 1.2;
+}
+
+/* ===== Lijnen ===== */
+
+hr {
+    width: 60px;
+    height: 1px;
+    margin: 32px auto;
+    border: 0;
+    background-color: var(--muted);
+    opacity: 0.6;
+}
+
+header hr {
+    margin-top: 0;
+}
+
+/* ===== Afbeelding ===== */
+
+.responsive-image {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    margin: 0 auto 40px;
+    /* Zachte randen: de foto loopt over in de zwarte pagina */
+    -webkit-mask-image: radial-gradient(ellipse 75% 75% at 50% 50%, #000 60%, transparent 100%);
+    mask-image: radial-gradient(ellipse 75% 75% at 50% 50%, #000 60%, transparent 100%);
+}
+
+/* ===== Tekst ===== */
+
+.content p {
+    margin: 0 0 1.4em;
+    text-align: left;       /* Lange tekst leest makkelijker links uitgelijnd */
+}
+
+strong {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* Kernzinnen: gecentreerd en iets groter */
+.content p.kernzin {
+    margin: 2em 0;
+    text-align: center;
+    font-size: 1.15em;
+    font-style: italic;
+}
+
+.content p.slot {
+    margin: 2.5em 0 0;
+    text-align: center;
+    font-family: var(--sans);
+    font-size: 0.85em;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.content p.slot strong {
+    font-weight: 500;
+}
+
+/* ===== Links ===== */
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover,
+a:focus-visible {
+    color: var(--accent-hover);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* Taalkeuze onderaan */
+.taal {
+    margin: 0;
+    text-align: center;
+    font-family: var(--sans);
+    font-size: 15px;
+}
+
+/* ===== Gsm ===== */
+
+@media (max-width: 600px) {
+    body {
+        font-size: 17px;    /* Niet kleiner: 13px was te klein om te lezen */
+        line-height: 1.7;
+    }
+
+    .container {
+        padding: 32px 20px 32px;
+    }
+
+    .responsive-image {
+        max-width: 280px;
+        margin-bottom: 32px;
+    }
+}
