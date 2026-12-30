@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://nondualism.42web.io/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nondualism.42web.io/"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://nondualism.42web.io/index_NL.html"/>
+    <loc>https://stevenan1213.github.io/nondualism/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stevenan1213.github.io/nondualism/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://stevenan1213.github.io/nondualism/index_NL.html"/>
   </url>
   <url>
-    <loc>https://nondualism.42web.io/index_NL.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nondualism.42web.io/"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://nondualism.42web.io/index_NL.html"/>
+    <loc>https://stevenan1213.github.io/nondualism/index_NL.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stevenan1213.github.io/nondualism/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://stevenan1213.github.io/nondualism/index_NL.html"/>
   </url>
 </urlset>
